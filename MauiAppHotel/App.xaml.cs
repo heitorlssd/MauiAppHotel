@@ -27,7 +27,7 @@ namespace MauiAppHotel
             },
             new Quarto()
             {
-                Descricao = "Suíte Crise",
+                Descricao = "Suíte Básica",
                 ValorDiariaAdulto = 25,
                 ValorDiariaCrianca = 12.5
             }
@@ -42,7 +42,7 @@ namespace MauiAppHotel
         {
             var w = new Window(new AppShell());
 
-            w.Height = 800;
+            w.Height = 850;
             w.Width = 500;
 
 

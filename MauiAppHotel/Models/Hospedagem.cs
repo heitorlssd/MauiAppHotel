@@ -24,7 +24,7 @@
             set
             {
                 if (value == 0)
-                    throw new Exception("Selecione a quantidade de adultos");
+                    throw new Exception("Selecione a quantidade de adultos.");
 
                 qnt_adultos = value;
             }

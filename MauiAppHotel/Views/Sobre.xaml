@@ -21,8 +21,8 @@
 
         <Border Margin="20"
                 Padding="10"
-                StrokeShape="25"
-                BackgroundColor="{StaticResource Primary}">
+                StrokeShape="20"
+                BackgroundColor="Transparent">
 
             <VerticalStackLayout Spacing="10"
                                  Padding="20">
@@ -31,25 +31,25 @@
                     Text="Heitor L. S. S. Dias"
                     VerticalOptions="Center" 
                     HorizontalOptions="Center"
-                    TextColor="{StaticResource PrimaryDark}"/>
+                    TextColor="{StaticResource Primary}"/>
 
                 <Label 
                     Text="Projeto desenvolvido em .NET MAUI"
                     VerticalOptions="Center" 
                     HorizontalOptions="Center" 
-                    TextColor="{StaticResource PrimaryDark}"/>
+                    TextColor="{StaticResource Primary}"/>
 
                 <Label 
                     Text="Contato: heitorlssd@gmail.com"
                     VerticalOptions="Center" 
                     HorizontalOptions="Center"
-                    TextColor="{StaticResource PrimaryDark}"/>
+                    TextColor="{StaticResource Primary}"/>
 
                 <Label 
                     Text="Maio de 2026"
                     VerticalOptions="Center" 
                     HorizontalOptions="Center"
-                    TextColor="{StaticResource PrimaryDark}"/>
+                    TextColor="{StaticResource Primary}"/>
                 
             </VerticalStackLayout>
             

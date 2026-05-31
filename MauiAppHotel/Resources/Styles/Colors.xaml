@@ -7,10 +7,10 @@
 
     <Color x:Key="Primary">LightGrey</Color>
     <Color x:Key="PrimaryDark">#222222</Color>
-    <Color x:Key="PrimaryDarkText">#242424</Color>
-    <Color x:Key="Secondary">#DFD8F7</Color>
+    <Color x:Key="PrimaryDarkText">LightGrey</Color>
+    <Color x:Key="Secondary">Grey</Color>
     <Color x:Key="SecondaryDarkText">LightGrey</Color>
-    <Color x:Key="Tertiary">#2B0B98</Color>
+    <Color x:Key="Tertiary">LightGrey</Color>
 
     <Color x:Key="White">White</Color>
     <Color x:Key="Black">Black</Color>

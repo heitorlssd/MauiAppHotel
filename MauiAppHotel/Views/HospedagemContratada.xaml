@@ -8,10 +8,11 @@
     <ContentPage.Resources>
     
     <Style TargetType="Frame">
-        
-        <Setter Property="BackgroundColor" Value="{StaticResource Primary}" />
-        
-    </Style>
+
+            <Setter Property="BackgroundColor" Value="Transparent" />
+            <Setter Property="BorderColor" Value="{StaticResource Primary}"/>
+
+        </Style>
     
 </ContentPage.Resources>
     
@@ -25,7 +26,7 @@
                TextColor="{StaticResource Primary}"
                Padding="20"/>
 
-        <Frame Margin="10">
+        <Frame Margin="20">
             
             <StackLayout  Orientation="Horizontal" >
                 
@@ -33,10 +34,10 @@
                                        Spacing="10">
                     
                     <Label Text="Adultos: " 
-                           TextColor="{StaticResource PrimaryDark}"/>
+                           TextColor="{StaticResource Primary}"/>
                     
                     <Label Text="{Binding QntAdultos}" 
-                           TextColor="{StaticResource PrimaryDark}" />
+                           TextColor="{StaticResource Primary}" />
                     
                 </HorizontalStackLayout>
 
@@ -44,10 +45,10 @@
                                        Spacing="10">
                     
                     <Label Text="Crianças: " 
-                           TextColor="{StaticResource PrimaryDark}"/>
+                           TextColor="{StaticResource Primary}"/>
                     
                     <Label Text="{Binding QntCriancas}" 
-                           TextColor="{StaticResource PrimaryDark}" />
+                           TextColor="{StaticResource Primary}" />
                     
                 </HorizontalStackLayout>
                 
@@ -56,7 +57,7 @@
             
         </Frame>
 
-        <Frame Margin="10">
+        <Frame Margin="20">
             
             <Grid ColumnDefinitions="*, *, *"
                   RowDefinitions="Auto, Auto">
@@ -64,44 +65,44 @@
                 <Label Grid.Row="0"
                        Grid.Column="0"
                        Text="Check-in:" 
-                       TextColor="{StaticResource PrimaryDark}"/>
+                       TextColor="{StaticResource Primary}"/>
                 
                 <Label Grid.Row="0"
                        Grid.Column="1"
                        Text="Check-out:" 
-                       TextColor="{StaticResource PrimaryDark}"/>
+                       TextColor="{StaticResource Primary}"/>
                 
                 <Label Grid.Row="0"
                        Grid.Column="2"
                        Text="Estadia:" 
-                       TextColor="{StaticResource PrimaryDark}"/>
+                       TextColor="{StaticResource Primary}"/>
 
                 <Label Grid.Row="1" Grid.Column="0" 
                        Text="{Binding DataCheckIn, StringFormat='{}{0:dd/MM/yyyy}'}"
-                       TextColor="{StaticResource PrimaryDark}" />
+                       TextColor="{StaticResource Primary}" />
 
                 <Label Grid.Row="1" Grid.Column="1" 
                        Text="{Binding DataCheckOut, StringFormat='{}{0:dd/MM/yyyy}'}"
-                       TextColor="{StaticResource PrimaryDark}" />
+                       TextColor="{StaticResource Primary}" />
 
                 <Label Grid.Row="1" Grid.Column="2" 
                        Text="{Binding Estadia}"
-                       TextColor="{StaticResource PrimaryDark}"/>
+                       TextColor="{StaticResource Primary}"/>
                 
             </Grid>
             
         </Frame>
 
-        <Frame Margin="10">
+        <Frame Margin="20">
             
             <HorizontalStackLayout HorizontalOptions="CenterAndExpand"
                                    Spacing="10">
                 
                 <Label Text="Valor Total: " 
-                       TextColor="{StaticResource PrimaryDark}"/>
+                       TextColor="{StaticResource Primary}"/>
                 
                 <Label Text="{Binding ValorTotal, StringFormat='{}{0:c}'} "
-                       TextColor="{StaticResource PrimaryDark}" />
+                       TextColor="{StaticResource Primary}" />
                 
             </HorizontalStackLayout>
             

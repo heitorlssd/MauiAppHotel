@@ -9,8 +9,9 @@
         
         <Style TargetType="Frame">
 
-            <Setter Property="BackgroundColor" Value="{StaticResource Primary}" />
-            
+            <Setter Property="BackgroundColor" Value="Transparent" />
+            <Setter Property="BorderColor" Value="{StaticResource Primary}"/>
+
         </Style>
         
     </ContentPage.Resources>
@@ -20,7 +21,7 @@
                          Padding="10"
                          Spacing="10">
 
-        <Label Text="Cálculo da Diária"
+        <Label Text="Monte seu Pacote"
                FontFamily="Bahnschrift"
                FontAttributes="Bold"
                FontSize="50"
@@ -28,20 +29,25 @@
                TextColor="{StaticResource Primary}"
                Padding="20"/>
 
-        <Border Padding="20"
-                BackgroundColor="#222222"
-                StrokeShape="10">
+        <Border Padding="30"
+                BackgroundColor="{StaticResource PrimaryDark}"
+                StrokeShape="15">
+            
             <VerticalStackLayout>
                 <Grid RowDefinitions="Auto, Auto"
-                      ColumnDefinitions="*, *, 2*">
+                      ColumnDefinitions="*, *, 3*"
+                      Padding="10"
+                      RowSpacing="10">
 
                     <Label Grid.Row="0" Grid.Column="0"
-                           Text="Adultos:" 
+                           Text="Adultos:"
+                           VerticalTextAlignment="Center"
                            TextColor="{StaticResource Primary}"/>
 
                     <Label Grid.Row="0" Grid.Column="1"
                            TextColor="{StaticResource Primary}"
                            Text="{Binding Value}"
+                           VerticalTextAlignment="Center"
                            BindingContext="{x:Reference stp_adultos}"/>
 
                     <Stepper Grid.Row="0" Grid.Column="2"
@@ -52,11 +58,13 @@
 
                     <Label Grid.Row="1" Grid.Column="0"
                            Text="Crianças:" 
+                           VerticalTextAlignment="Center"
                            TextColor="{StaticResource Primary}"/>
 
                     <Label Grid.Row="1" Grid.Column="1"
                            TextColor="{StaticResource Primary}"
                            Text="{Binding Value}"
+                           VerticalTextAlignment="Center"
                            BindingContext="{x:Reference stp_criancas}"/>
 
                     <Stepper Grid.Row="1" Grid.Column="2"
@@ -67,55 +75,64 @@
                 </Grid>
 
                 <Frame Padding="10"
-                       Margin="10">
+                       Margin="10"
+                       CornerRadius="10">
                     
-                    <VerticalStackLayout>
+                    <VerticalStackLayout Padding="10"
+                                         Spacing="10">
 
                         <Label Text="Escolha sua Suíte"
                                    TextTransform="Uppercase"
                                    FontSize="Subtitle"
-                                   TextColor="{StaticResource PrimaryDark}"/>
+                                   TextColor="{StaticResource Primary}"/>
 
                         <Label Text="Selecione sua Acomodação"
-                               TextColor="{StaticResource PrimaryDark}"/>
+                               TextColor="{StaticResource Primary}"/>
 
                         <Picker x:Name="pck_quarto"
-                                ItemDisplayBinding="{Binding Descricao}"/>
+                                ItemDisplayBinding="{Binding Descricao}"
+                                TextColor="{StaticResource Primary}"/>
 
                     </VerticalStackLayout>
                     
                 </Frame>
 
                 <Frame Padding="10"
-                       Margin="10">
+                       Margin="10"
+                       CornerRadius="10">
                     
-                    <VerticalStackLayout Spacing="10">
+                    <VerticalStackLayout Padding="10"
+                                         Spacing="10">
 
                         <Label Text="Período da Estadia"
                                TextTransform="Uppercase"
                                FontSize="Subtitle"
-                               TextColor="{StaticResource PrimaryDark}"/>
+                               TextColor="{StaticResource Primary}"/>
 
-                        <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
+                        <HorizontalStackLayout HorizontalOptions="StartAndExpand"
+                                               Spacing="10">
                             
                             <Label Text="Check-in:" 
-                                   TextColor="{StaticResource PrimaryDark}"/>
+                                   TextColor="{StaticResource Primary}"
+                                   VerticalTextAlignment="Center"/>
                             
                             <DatePicker x:Name="dtpck_checkin"
                                         DateSelected="dtpck_checkin_DateSelected"
                                         Format="dd/MM/yyyy"
-                                        TextColor="{StaticResource PrimaryDark}"/>
+                                        TextColor="{StaticResource Primary}"/>
                             
                         </HorizontalStackLayout>
 
-                        <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
+                        <HorizontalStackLayout HorizontalOptions="StartAndExpand"
+                                               Spacing="10">
                             
                             <Label Text="Check-out:"
-                                   TextColor="{StaticResource PrimaryDark}"/>
+                                   TextColor="{StaticResource Primary}"
+                                   VerticalTextAlignment="Center"/>
                             
                             <DatePicker x:Name="dtpck_checkout"
                                         Format="dd/MM/yyyy"
-                                        TextColor="{StaticResource PrimaryDark}"/>
+                                        TextColor="{StaticResource Primary}"/>
                             
                         </HorizontalStackLayout>
                         
@@ -129,15 +146,17 @@
                         Margin="10"
                         BackgroundColor="{StaticResource Primary}"/>
 
-                <Button Text="Sobre"
+            </VerticalStackLayout>
+            
+        </Border>
+        
+        <Button Text="Sobre"
                         TextColor="{StaticResource PrimaryDark}"
                         Clicked="Button_Sobre_Clicked"
-                        Margin="10"
+                        HorizontalOptions="End"
+                        Margin="20"
                         BackgroundColor="{StaticResource Primary}"/>
-
-            </VerticalStackLayout>
-        </Border>
-
+        
     </VerticalStackLayout>
 
 </ContentPage>

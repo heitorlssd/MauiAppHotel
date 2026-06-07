@@ -16,6 +16,7 @@
         
     </ContentPage.Resources>
 
+    <ScrollView>
 
     <VerticalStackLayout VerticalOptions="CenterAndExpand"
                          Padding="10"
@@ -27,7 +28,7 @@
                FontSize="50"
                HorizontalTextAlignment="Center"
                TextColor="{StaticResource Primary}"
-               Padding="20"/>
+               Padding="10"/>
 
         <Border Padding="30"
                 BackgroundColor="{StaticResource PrimaryDark}"
@@ -158,5 +159,7 @@
                         BackgroundColor="{StaticResource Primary}"/>
         
     </VerticalStackLayout>
+
+    </ScrollView>
 
 </ContentPage>
